@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Next.js
+cover-gen/.next/
+cover-gen/out/
+
+# Environment variables
+.env*
+.env.local
+cover-gen/.env*
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
