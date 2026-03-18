@@ -1,0 +1,1190 @@
+{
+  "summary": {
+    "files_analyzed": 11,
+    "total_lines": 3658,
+    "code_lines": 2863,
+    "comment_lines": 296
+  },
+  "languages": {
+    "typescript": {
+      "files": 7,
+      "lines": 425
+    },
+    "python": {
+      "files": 4,
+      "lines": 2438
+    }
+  },
+  "security": {
+    "critical": [],
+    "high": [
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 46,
+        "type": "sql_injection",
+        "severity": "high",
+        "message": "Potential SQL injection vulnerability"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 46,
+        "type": "sql_injection",
+        "severity": "high",
+        "message": "Potential SQL injection vulnerability"
+      }
+    ],
+    "medium": [
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 51,
+        "type": "xss_vulnerable",
+        "severity": "medium",
+        "message": "Potential XSS vulnerability - unescaped HTML rendering"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 56,
+        "type": "unsafe_react_html",
+        "severity": "medium",
+        "message": "React unsafe HTML pattern detected - ensure content is sanitized"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 61,
+        "type": "insecure_protocol",
+        "severity": "medium",
+        "message": "Insecure HTTP protocol used"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 51,
+        "type": "xss_vulnerable",
+        "severity": "medium",
+        "message": "Potential XSS vulnerability - unescaped HTML rendering"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 56,
+        "type": "unsafe_react_html",
+        "severity": "medium",
+        "message": "React unsafe HTML pattern detected - ensure content is sanitized"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 61,
+        "type": "insecure_protocol",
+        "severity": "medium",
+        "message": "Insecure HTTP protocol used"
+      }
+    ],
+    "low": [
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 66,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 553,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 554,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 555,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 556,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 560,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 561,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 562,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 563,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 564,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 565,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 568,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 570,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 571,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 576,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 577,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 578,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 579,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 580,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 582,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 585,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 586,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 590,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 591,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 592,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 593,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 597,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 598,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 599,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 600,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 601,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 605,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 606,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 607,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 608,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 609,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 613,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 614,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 615,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 616,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 617,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 618,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 619,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 623,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 625,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 626,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 627,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 629,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 630,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 669,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 679,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 681,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 687,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 361,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 374,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 809,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 813,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 814,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 816,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 817,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 821,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 824,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 825,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 826,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 827,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 828,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 829,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 830,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 831,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 833,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 834,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 66,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 553,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 554,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 555,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 556,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 560,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 561,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 562,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 563,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 564,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 565,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 568,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 570,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 571,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 576,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 577,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 578,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 579,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 580,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 582,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 585,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 586,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 590,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 591,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 592,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 593,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 597,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 598,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 599,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 600,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 601,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 605,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 606,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 607,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 608,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 609,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 613,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 614,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 615,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 616,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 617,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 618,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 619,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 623,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 625,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 626,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 627,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 629,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 630,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 669,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 679,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 681,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "line": 687,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 361,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 374,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 809,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 813,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 814,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 816,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 817,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 821,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 824,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 825,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 826,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 827,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 828,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 829,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 830,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 831,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 833,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "line": 834,
+        "type": "debug_code",
+        "severity": "low",
+        "message": "Debug code should be removed in production"
+      }
+    ],
+    "info": []
+  },
+  "complexity": {
+    "high_complexity_files": [
+      {
+        "file": "src\\app\\api\\generate\\route.ts",
+        "complexity": 23,
+        "nesting": 5
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "complexity": 130,
+        "nesting": 3
+      },
+      {
+        "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "complexity": 34,
+        "nesting": 6
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+        "complexity": 130,
+        "nesting": 3
+      },
+      {
+        "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+        "complexity": 34,
+        "nesting": 6
+      }
+    ],
+    "average_complexity": 34.2
+  },
+  "code_smells": [
+    {
+      "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+      "type": "large_file",
+      "details": "691 lines (threshold: 500)"
+    },
+    {
+      "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+      "type": "large_file",
+      "details": "867 lines (threshold: 500)"
+    },
+    {
+      "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+      "type": "large_file",
+      "details": "691 lines (threshold: 500)"
+    },
+    {
+      "file": ".agent\\skills\\senior-fullstack\\scripts\\project_scaffolder.py",
+      "type": "large_file",
+      "details": "867 lines (threshold: 500)"
+    }
+  ],
+  "dependencies": {
+    "package_managers": [
+      "npm"
+    ],
+    "total_deps": 16,
+    "outdated": [],
+    "vulnerable": [],
+    "recommendations": []
+  },
+  "tests": {
+    "source_files": 11,
+    "test_files": 0,
+    "estimated_coverage": 0,
+    "rating": "poor",
+    "recommendation": "Consider adding more tests (70% gap to target)"
+  },
+  "documentation": {
+    "has_readme": true,
+    "has_contributing": false,
+    "has_license": false,
+    "has_changelog": false,
+    "api_docs": [],
+    "score": 30
+  },
+  "overall_score": 0,
+  "grade": "F",
+  "recommendations": [
+    {
+      "priority": "P1",
+      "category": "security",
+      "issue": "Potential SQL injection vulnerability",
+      "file": ".gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+      "action": "Review and fix security vulnerability"
+    },
+    {
+      "priority": "P1",
+      "category": "security",
+      "issue": "Potential SQL injection vulnerability",
+      "file": ".agent\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+      "action": "Review and fix security vulnerability"
+    },
+    {
+      "priority": "P1",
+      "category": "quality",
+      "issue": "Low test coverage: 0%",
+      "action": "Add unit tests to improve coverage to at least 70%"
+    },
+    {
+      "priority": "P2",
+      "category": "maintainability",
+      "issue": "High complexity in src\\app\\api\\generate\\route.ts",
+      "action": "Refactor to reduce cyclomatic complexity"
+    },
+    {
+      "priority": "P2",
+      "category": "maintainability",
+      "issue": "High complexity in .gemini\\antigravity\\skills\\senior-fullstack\\scripts\\code_quality_analyzer.py",
+      "action": "Refactor to reduce cyclomatic complexity"
+    }
+  ]
+}
